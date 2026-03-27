@@ -1,4 +1,4 @@
-# expense-tracker-using-AI
+# expense-tracker-using-AI #VIBECODING
 # 💰 Expense Tracker with Visuals  A web-based expense tracking application built using  Python and Streamlit as part of the Elevate Labs  Internship Project Phase.  ## 🎯 Objective Track daily expenses, visualize spending patterns, and  manage budgets effectively through an interactive dashboard. 
 # 💰 Expense Tracker with Visuals
 
